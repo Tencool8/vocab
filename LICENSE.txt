@@ -1,0 +1,29 @@
+﻿背單詞（Vocab）使用條款
+© 2026 @没有弯弯绕绕的朗哥　版權所有
+
+【繁體】
+1. 免費使用：個人、家庭學習，同埋學校課堂教學，都可以免費使用。
+2. 歡迎分享：可以轉發「原裝」壓縮包或者官方網址，但要註明作者「@没有弯弯绕绕的朗哥」同出處，唔可以收費。
+3. 禁止商用：未經作者書面同意，唔可以出售、放入收費課程／App／會員內容，或者用嚟賺廣告流量。
+4. 唔可以改完再發佈：自己改嚟自用可以，但唔可以將改過嘅版本當原版發佈，唔可以刪除作者署名或者冒認作者。
+5. 第三方內容：課本詞表、字典讀音、微軟讀音、表情符號等，版權屬各原作者或出版社；中文筆順數據來自 Hanzi Writer（Make Me a Hanzi，Arphic Public License）。本程式只作學習用途。
+6. 免責：本程式按現狀提供，盡量做到準確，但唔保證完全冇錯。讀音下載工具會連接第三方網站，使用時請遵守該網站嘅條款。
+7. 正版下載：請只從作者公佈嘅渠道下載；可以用作者公佈嘅 SHA-256 校驗碼核對檔案有冇被改過。
+
+【简体】
+1. 免费使用：个人、家庭学习，以及学校课堂教学，都可以免费使用。
+2. 欢迎分享：可以转发「原装」压缩包或官方网址，但须注明作者「@没有弯弯绕绕的朗哥」及出处，不得收费。
+3. 禁止商用：未经作者书面同意，不得出售、放入收费课程／App／会员内容，或用于赚取广告流量。
+4. 不得修改后再发布：自行修改供自己使用可以，但不得把修改版当作原版发布，不得删除作者署名或冒认作者。
+5. 第三方内容：课本词表、词典读音、微软读音、表情符号等，版权归各原作者或出版社所有；中文笔顺数据来自 Hanzi Writer（Make Me a Hanzi，Arphic Public License）。本程序仅供学习用途。
+6. 免责：本程序按现状提供，尽量做到准确，但不保证完全无误。读音下载工具会连接第三方网站，使用时请遵守该网站的条款。
+7. 正版下载：请只从作者公布的渠道下载；可用作者公布的 SHA-256 校验码核对文件是否被改动。
+
+【English】
+Vocab (背單詞) (c) 2026 @没有弯弯绕绕的朗哥. All rights reserved.
+- Free for personal, family and classroom use.
+- You may share the original, unmodified package or the official link, with credit to the author. No fees.
+- No commercial use without written permission from the author.
+- You may change it for your own use, but do not publish changed versions, remove the credit, or claim it as your own.
+- Word lists, dictionary audio, Microsoft voices and emoji belong to their owners. Chinese stroke data: Hanzi Writer / Make Me a Hanzi (Arphic Public License). This app is for learning only.
+- Provided "as is", without warranty.
